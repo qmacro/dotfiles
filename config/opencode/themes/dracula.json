@@ -8,11 +8,11 @@
       "selection": "#282A36",
       "action": {
         "primary": {
-          "base": "#282A36",
-          "$hovered": "#282A36",
-          "$focused": "#282A36",
-          "$pressed": "#282A36",
-          "$selected": "#282A36",
+          "base": "$text.base",
+          "$hovered": "$text.base",
+          "$focused": "$hue.neutral.800",
+          "$pressed": "$hue.neutral.800",
+          "$selected": "$hue.interactive.200",
           "$disabled": "$hue.neutral.500"
         },
         "secondary": {
@@ -61,11 +61,11 @@
       },
       "action": {
         "primary": {
-          "base": "#BD93F9",
-          "$hovered": "#A87EF0",
-          "$focused": "#BD93F9",
-          "$pressed": "#9B72E8",
-          "$selected": "#BD93F9",
+          "base": "transparent",
+          "$hovered": "$hue.neutral.700",
+          "$focused": "$hue.interactive.200",
+          "$pressed": "$hue.interactive.300",
+          "$selected": "transparent",
           "$disabled": "$hue.neutral.600"
         },
         "secondary": {
@@ -163,23 +163,23 @@
         "base": "$background.raised.base",
         "action": {
           "primary": {
-            "base": "transparent",
-            "$hovered": "#7A4CCE",
-            "$focused": "#BD93F9",
-            "$pressed": "#9B72E8",
-            "$selected": "#BD93F9",
+            "base": "#1A3A1A",
+            "$hovered": "#1E6B2A",
+            "$focused": "#50FA7B",
+            "$pressed": "#2EDE5A",
+            "$selected": "#50FA7B",
             "$disabled": "$hue.neutral.600"
           },
           "secondary": {
-            "base": "transparent",
-            "$hovered": "$hue.neutral.600",
-            "$focused": "$hue.neutral.500",
-            "$selected": "$hue.neutral.500",
+            "base": "#1A1A3A",
+            "$hovered": "#2D3878",
+            "$focused": "#6272A4",
+            "$selected": "#6272A4",
             "$disabled": "transparent"
           },
           "destructive": {
-            "base": "transparent",
-            "$hovered": "#C83333",
+            "base": "#3A1A1A",
+            "$hovered": "#7A1A1A",
             "$focused": "#FF5555",
             "$pressed": "#C83333",
             "$selected": "#FF5555",
@@ -190,23 +190,23 @@
       "text": {
         "action": {
           "primary": {
-            "base": "#BD93F9",
-            "$hovered": "#F8F8F2",
+            "base": "#50FA7B",
+            "$hovered": "#8AFCA8",
             "$focused": "#282A36",
             "$pressed": "#282A36",
             "$selected": "#282A36",
             "$disabled": "$hue.neutral.500"
           },
           "secondary": {
-            "base": "$hue.neutral.300",
-            "$hovered": "$hue.neutral.100",
-            "$focused": "$hue.neutral.100",
-            "$selected": "$hue.neutral.100",
+            "base": "#6272A4",
+            "$hovered": "#A0B4F8",
+            "$focused": "#F8F8F2",
+            "$selected": "#F8F8F2",
             "$disabled": "$hue.neutral.500"
           },
           "destructive": {
             "base": "#FF5555",
-            "$hovered": "#F8F8F2",
+            "$hovered": "#FF8888",
             "$focused": "#F8F8F2",
             "$selected": "#F8F8F2",
             "$disabled": "$hue.neutral.500"
