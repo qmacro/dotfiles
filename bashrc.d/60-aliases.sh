@@ -41,3 +41,6 @@ alias blog='cd $WORK/gh/github.com/qmacro/qmacro.github.io'
 alias ghe='GH_HOST=github.tools.sap gh'
 
 alias oc=opencode
+
+# Summon gargantu!
+alias garg='tmux new-window -n gargantu \; send-keys "cd /work/gh/github.com/qmacro/gargantu && opencode" C-m \;'
